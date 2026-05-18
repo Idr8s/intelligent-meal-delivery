@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "548549570273",
+    "project_id": "intelligent-meal-delivery",
+    "storage_bucket": "intelligent-meal-delivery.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:548549570273:android:11288cdfb87c4479d711a0",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYlCL0PVuHbM9W_klgCaOoT25qMGmVSiU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:548549570273:android:f415215980b6221cd711a0",
+        "android_client_info": {
+          "package_name": "com.example.frontend"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYlCL0PVuHbM9W_klgCaOoT25qMGmVSiU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:548549570273:android:1ca398c45bc9766dd711a0",
+        "android_client_info": {
+          "package_name": "com.intelligent_delivery"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYlCL0PVuHbM9W_klgCaOoT25qMGmVSiU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

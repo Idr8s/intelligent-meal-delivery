@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "intelligent-meal-delivery",
+          "appId": "1:548549570273:android:11288cdfb87c4479d711a0",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "intelligent-meal-delivery",
+          "configurations": {
+            "android": "1:548549570273:android:11288cdfb87c4479d711a0",
+            "ios": "1:548549570273:ios:ec1875d403fe25b6d711a0",
+            "macos": "1:548549570273:ios:ec1875d403fe25b6d711a0",
+            "web": "1:548549570273:web:74d5df6ec264bbbbd711a0",
+            "windows": "1:548549570273:web:9b966654f1707aa4d711a0"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
